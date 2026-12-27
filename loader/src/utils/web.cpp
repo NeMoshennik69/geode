@@ -710,7 +710,7 @@ public:
         }
 
         // always set connection timeout to avoid hanging indefinitely (2.5 seconds)
-        curl_easy_setopt(curl, CURLOPT_CONNECTTIMEOUT_MS, 2500L);
+        curl_easy_setopt(curl, CURLOPT_CONNECTTIMEOUT_MS, 30000L);
 
         // Set a larger buffer size to try and help reduce read/write, default is 16kb but we bump it up to 256kb
         // This buffer will be shared across all connections, so a larger number is ok
